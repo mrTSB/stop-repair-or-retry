@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "questions": 1024,
+  "policy_outcomes": 3072,
+  "summary_sha256": "0e2d79e5d5262414afa1363ea10593d9f102ffe1bfb74fbaa9b51dce814c699b",
+  "per_question_sha256": "721ea6b2c7aafb5a8c4c8c13526461db94623236a615a793a6a9af6ccb4f23b4"
+}

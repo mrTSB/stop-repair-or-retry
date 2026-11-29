@@ -4,6 +4,8 @@ A reproducible starting point for the CS238 proposal: generate paired solver tra
 
 The [complete A/B/C reproduction handoff](results/reproduction/README.md) includes the latest labeled splits and selected controllers in Git, plus a downloadable full runtime archive with all response banks, intermediate models, observer assets, source datasets, and the reserved test set. It provides portable setup, replay, audit, and refitting commands.
 
+The [completed 1,024-question held-out A/B/C evaluation](results/heldout-abc-20261127/README.md) includes all labeled test questions, all 3,072 outcomes, full response/audit evidence, frozen checkpoints and charts. Accuracy is A56.15%, B67.97%, C65.82%; C uses18.92% less logical compute than B with2.15 percentage points lower accuracy.
+
 Aggregated benchmark reports are indexed in [`results/benchmark-baselines/README.md`](results/benchmark-baselines/README.md).
 
 The [cached math/science dataset and characterization](results/cached-tree-dataset/README.md) includes 560 complete solver trees, explicit 100/60/400 train/dev/test splits, and five fixed baseline results. It is a standalone dataset contribution, with no new controller claims.

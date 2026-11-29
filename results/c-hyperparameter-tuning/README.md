@@ -2,6 +2,8 @@
 
 The first search improves the **repeatedly reused development-panel** result from 177/256 to 178/256 while reducing the original compute proxy by 10.67%. It does **not** establish a generalization improvement: selection on three development folds and scoring the fourth yields 171/256, versus the already development-selected original checkpoint's 177/256. Keep the candidate separate from the frozen reference.
 
+**November 29 held-out follow-up:** The current accuracy-first candidate has now been evaluated without further tuning on all1,024 reserved questions: C674/1024 (65.82%), B696/1024 (67.97%), A575/1024 (56.15%). C saves18.92% logical compute versus B with2.15 percentage points lower accuracy. See the [complete held-out results and test set](../heldout-abc-20261127/README.md). Statements below about unvalidated candidates and unused test data describe the original development-search stage.
+
 ## Experiment index
 
 | Run | Objective | Development result | Evidence |
