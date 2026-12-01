@@ -1,0 +1,6 @@
+full C grading matches Gia per question: 674 / 1024
+variant                        n  correct     acc   compute  review  vs full C
+full                        1024      674  65.82%    3148.4    0.67  +0.00pp [+0.00,+0.00] +0/-0 compute +0.0%
+never-review                1024      555  54.20%    1200.5    0.00  -11.62pp [-13.77,-9.47] +17/-136 compute -61.9%
+full {'math': (473, 512, 1741), 'chemistry': (97, 256, 4616), 'physics': (104, 256, 4496)}
+never-review {'math': (450, 512, 672), 'chemistry': (44, 256, 1926), 'physics': (61, 256, 1533)}

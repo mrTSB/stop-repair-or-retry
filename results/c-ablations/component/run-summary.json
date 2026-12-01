@@ -1,0 +1,54 @@
+{
+  "variants": {
+    "full": {
+      "questions": 1024,
+      "new_solver_requests": 0,
+      "seconds": 22,
+      "differs_from_gia": 0,
+      "encoder_input_hash_differences": 61
+    },
+    "full-files": {
+      "questions": 1024,
+      "new_solver_requests": 0,
+      "seconds": 620,
+      "differs_from_gia": 0,
+      "encoder_input_hash_differences": 61
+    },
+    "physics-single-smooth8": {
+      "questions": 256,
+      "new_solver_requests": 34,
+      "seconds": 128
+    },
+    "physics-single-smooth32": {
+      "questions": 256,
+      "new_solver_requests": 0,
+      "seconds": 9
+    },
+    "raw-review": {
+      "questions": 1024,
+      "new_solver_requests": 42,
+      "seconds": 352
+    },
+    "flat-root": {
+      "questions": 1024,
+      "new_solver_requests": 140,
+      "seconds": 903
+    },
+    "one-expert-math": {
+      "questions": 1024,
+      "new_solver_requests": 56,
+      "seconds": 1686
+    },
+    "one-expert-chemistry": {
+      "questions": 1024,
+      "new_solver_requests": 23,
+      "seconds": 415
+    },
+    "one-expert-physics": {
+      "questions": 1024,
+      "new_solver_requests": 70,
+      "seconds": 170
+    }
+  },
+  "total_new_solver_requests": 365
+}

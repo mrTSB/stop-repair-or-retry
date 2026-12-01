@@ -1,0 +1,17 @@
+{
+  "variants": {
+    "full": {
+      "questions": 1024,
+      "new_solver_requests": 0,
+      "seconds": 29,
+      "differs_from_gia": 0,
+      "encoder_input_hash_differences": 57
+    },
+    "never-review": {
+      "questions": 1024,
+      "new_solver_requests": 399,
+      "seconds": 799
+    }
+  },
+  "total_new_solver_requests": 399
+}

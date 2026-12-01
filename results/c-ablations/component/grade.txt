@@ -1,0 +1,20 @@
+full C grading matches Gia per question: 674 / 1024
+variant                        n  correct     acc   compute  review  vs full C
+flat-root                   1024      706  68.95%    3992.5    1.00  +3.12pp [+1.95,+4.30] +36/-4 compute +26.8%
+full-files                  1024      674  65.82%    3148.4    0.67  +0.00pp [+0.00,+0.00] +0/-0 compute +0.0%
+full                        1024      674  65.82%    3148.4    0.67  +0.00pp [+0.00,+0.00] +0/-0 compute +0.0%
+one-expert-chemistry        1024      696  67.97%    3719.0    0.87  +2.15pp [+1.17,+3.12] +25/-3 compute +18.1%
+one-expert-math             1024      683  66.70%    3297.4    0.70  +0.88pp [+0.20,+1.56] +11/-2 compute +4.7%
+one-expert-physics          1024      654  63.87%    2561.2    0.46  -1.95pp [-3.12,-0.88] +9/-29 compute -18.7%
+physics-single-smooth32      256      104  40.62%    4488.8    0.86  +0.00pp [+0.00,+0.00] +0/-0 compute -0.2%
+physics-single-smooth8       256      104  40.62%    4455.6    0.83  +0.00pp [-1.56,+1.56] +2/-2 compute -0.9%
+raw-review                  1024      669  65.33%    3074.9    0.67  -0.49pp [-1.07,+0.10] +2/-7 compute -2.3%
+flat-root {'math': (487, 512, 3027), 'chemistry': (104, 256, 4973), 'physics': (115, 256, 4942)}
+full-files {'math': (473, 512, 1741), 'chemistry': (97, 256, 4616), 'physics': (104, 256, 4496)}
+full {'math': (473, 512, 1741), 'chemistry': (97, 256, 4616), 'physics': (104, 256, 4496)}
+one-expert-chemistry {'math': (484, 512, 2505), 'chemistry': (97, 256, 4616), 'physics': (115, 256, 5250)}
+one-expert-math {'math': (473, 512, 1741), 'chemistry': (96, 256, 4502), 'physics': (114, 256, 5205)}
+one-expert-physics {'math': (457, 512, 808), 'chemistry': (93, 256, 4132), 'physics': (104, 256, 4496)}
+physics-single-smooth32 {'physics': (104, 256, 4489)}
+physics-single-smooth8 {'physics': (104, 256, 4456)}
+raw-review {'math': (473, 512, 1717), 'chemistry': (94, 256, 4518), 'physics': (102, 256, 4348)}

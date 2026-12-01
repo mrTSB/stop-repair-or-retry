@@ -1,0 +1,121 @@
+{
+  "reference_sha256_matches_protocol": true,
+  "variants": {
+    "full": {
+      "overall": {
+        "n": 1024,
+        "correct": 674,
+        "accuracy": 0.658203125,
+        "wilson95": [
+          0.6286090974128268,
+          0.6866146145901365
+        ],
+        "mean_compute": 3148.4407617920197,
+        "review_rate": 0.6708984375
+      },
+      "by_subject": {
+        "math": {
+          "n": 512,
+          "correct": 473,
+          "accuracy": 0.923828125,
+          "wilson95": [
+            0.8975633728664396,
+            0.9437804016184606
+          ],
+          "mean_compute": 1740.9886701647579,
+          "review_rate": 0.453125
+        },
+        "chemistry": {
+          "n": 256,
+          "correct": 97,
+          "accuracy": 0.37890625,
+          "wilson95": [
+            0.32168476294187087,
+            0.43970820228626983
+          ],
+          "mean_compute": 4615.550778063516,
+          "review_rate": 0.921875
+        },
+        "physics": {
+          "n": 256,
+          "correct": 104,
+          "accuracy": 0.40625,
+          "wilson95": [
+            0.34790367679855766,
+            0.4673682962812932
+          ],
+          "mean_compute": 4496.234928775046,
+          "review_rate": 0.85546875
+        }
+      },
+      "minus_full_C": {
+        "accuracy_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "variant_only_correct": 0,
+        "full_only_correct": 0,
+        "compute_change_fraction": 0.0
+      }
+    },
+    "never-review": {
+      "overall": {
+        "n": 1024,
+        "correct": 555,
+        "accuracy": 0.5419921875,
+        "wilson95": [
+          0.5113756772413545,
+          0.5722948142162221
+        ],
+        "mean_compute": 1200.5308763471949,
+        "review_rate": 0.0
+      },
+      "by_subject": {
+        "math": {
+          "n": 512,
+          "correct": 450,
+          "accuracy": 0.87890625,
+          "wilson95": [
+            0.8477906572251377,
+            0.9043784314848653
+          ],
+          "mean_compute": 672.0024090688285,
+          "review_rate": 0.0
+        },
+        "chemistry": {
+          "n": 256,
+          "correct": 44,
+          "accuracy": 0.171875,
+          "wilson95": [
+            0.13059812036467136,
+            0.2228537854148068
+          ],
+          "mean_compute": 1925.564251252483,
+          "review_rate": 0.0
+        },
+        "physics": {
+          "n": 256,
+          "correct": 61,
+          "accuracy": 0.23828125,
+          "wilson95": [
+            0.1902054003663705,
+            0.2940955244815466
+          ],
+          "mean_compute": 1532.5544359986397,
+          "review_rate": 0.0
+        }
+      },
+      "minus_full_C": {
+        "accuracy_difference": -0.1162109375,
+        "ci95": [
+          -0.1376953125,
+          -0.0947265625
+        ],
+        "variant_only_correct": 17,
+        "full_only_correct": 136,
+        "compute_change_fraction": -0.6186903400196482
+      }
+    }
+  }
+}
